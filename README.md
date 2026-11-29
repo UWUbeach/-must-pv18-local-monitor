@@ -327,4 +327,7 @@ docker logs -f homeassistant
 
 ## 16. Скріншоти
 
+Сповіщення про зникнення світла з відсотком батареї:
+
+![Сповіщення про відключення](screenshots/notification.jpg)
 
