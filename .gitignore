@@ -1,0 +1,15 @@
+# Секрети Home Assistant — НІКОЛИ не завантажувати
+.storage/
+*.db
+*.db-journal
+.env
+askpass.sh
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Логи та тимчасові файли
+*.log
+/tmp/
